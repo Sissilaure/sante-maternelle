@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Kénéya — Santé maternelle & infantile (SMI)
 
-## Getting Started
+Kénéya est un prototype d’agent IA pour **numériser les carnets de santé** (photo → extraction) et proposer un **suivi proactif** (vaccins, conseils, suivi grossesse).
 
-First, run the development server:
+### Fonctionnalités (démo)
+
+- **Analyse carnet** : import d’une photo + extraction IA + statut “à jour / à prévoir / urgent”.
+- **Suivi grossesse** : chat “SageFemmeIA” + journal des symptômes + calcul DPA + calendrier des consultations.
+- **Dictée vocale** (si support navigateur) : bouton micro dans le chat grossesse pour dicter une question.
+
+### Prérequis
+
+- Node.js (recommandé : version récente)
+- Une clé API Gemini (Google)
+
+### Configuration
+
+1) Copier `.env.example` en `.env.local`
+
+2) Remplacer `OPENROUTER_API_KEY` par votre clé
+
+⚠️ Ne commitez jamais `.env.local` (secrets).
+
+### Lancer en local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Notes sécurité / responsabilité
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Kénéya fournit des informations générales et **ne remplace pas** un professionnel de santé.
+En cas d’urgence, consultez immédiatement un centre de santé.
